@@ -1,0 +1,461 @@
+﻿
+/* ==========================================
+   VELORENT PREMIUM VEHICLE COLLECTION
+========================================== */
+
+.velorent-collection {
+    padding: 85px 5%;
+    background: #f5f3ec;
+    color: #25372d;
+}
+
+.collection-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 25px;
+    margin-bottom: 42px;
+}
+
+.collection-eyebrow,
+.detail-eyebrow {
+    color: #9b8052;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.collection-heading h2,
+.spec-heading h2,
+.car-closing h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(32px, 4vw, 49px);
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 15px 0 0;
+}
+
+.collection-heading h2 em {
+    color: #8a795d;
+    font-weight: 400;
+}
+
+.collection-count {
+    color: #8a887d;
+    font-size: 10px;
+    letter-spacing: 2px;
+    padding-bottom: 8px;
+}
+
+.fleet-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px 22px;
+}
+
+.fleet-card {
+    display: block;
+    background: #fff;
+    color: #25372d;
+    text-decoration: none;
+    transition: transform .3s ease, box-shadow .3s ease;
+    overflow: hidden;
+}
+
+.fleet-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(30, 45, 35, .10);
+}
+
+.fleet-image {
+    position: relative;
+    height: 225px;
+    overflow: hidden;
+    background: #e6e3da;
+}
+
+.fleet-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s ease;
+}
+
+.fleet-card:hover .fleet-image img {
+    transform: scale(1.05);
+}
+
+.fleet-category {
+    position: absolute;
+    bottom: 14px;
+    left: 14px;
+    background: rgba(30, 45, 35, .88);
+    color: #f5f3ec;
+    padding: 8px 12px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.fleet-info {
+    padding: 21px 22px 23px;
+}
+
+.fleet-brand {
+    color: #9b8052;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.fleet-info h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    font-weight: 400;
+    margin: 9px 0 20px;
+}
+
+.fleet-bottom {
+    border-top: 1px solid #e9e6dd;
+    padding-top: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.fleet-price {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.fleet-price small {
+    font-size: 11px;
+    color: #858579;
+    font-weight: 400;
+}
+
+.fleet-arrow {
+    color: #9b8052;
+    font-size: 21px;
+}
+
+/* INDIVIDUAL CAR PAGES */
+
+.car-page-header {
+    height: 85px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #26382e;
+    color: #f6f3e9;
+}
+
+.car-logo {
+    color: #f6f3e9;
+    text-decoration: none;
+    font-size: 21px;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.car-logo span {
+    color: #bca477;
+}
+
+.car-page-header nav {
+    display: flex;
+    gap: 35px;
+}
+
+.car-page-header nav a,
+.header-book {
+    color: #e8e5d9;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.header-book {
+    border: 1px solid #9b8052;
+    padding: 12px 17px;
+}
+
+.car-detail-page {
+    background: #f6f4ed;
+    color: #293a30;
+    padding: 0 7%;
+}
+
+.car-breadcrumb {
+    padding: 27px 0;
+    display: flex;
+    gap: 12px;
+    color: #969386;
+    font-size: 11px;
+}
+
+.car-breadcrumb a {
+    color: #69776b;
+    text-decoration: none;
+}
+
+.car-detail-hero {
+    display: grid;
+    grid-template-columns: 1.25fr .75fr;
+    gap: 55px;
+    align-items: center;
+    padding: 25px 0 90px;
+}
+
+.car-detail-image {
+    height: 480px;
+    position: relative;
+    overflow: hidden;
+    background: #e3e0d6;
+}
+
+.car-detail-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 20px;
+    left: 22px;
+    color: white;
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-shadow: 0 1px 8px #000;
+}
+
+.car-detail-intro h1 {
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+    font-size: clamp(38px, 4vw, 58px);
+    line-height: 1.12;
+    margin: 18px 0 25px;
+}
+
+.detail-line {
+    width: 55px;
+    height: 1px;
+    background: #a68b5d;
+    margin-bottom: 25px;
+}
+
+.car-detail-intro > p {
+    color: #77786e;
+    font-size: 14px;
+    line-height: 2;
+    max-width: 430px;
+}
+
+.detail-price-block {
+    margin-top: 42px;
+    padding-top: 25px;
+    border-top: 1px solid #dedbd1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.detail-price-label {
+    color: #9b8052;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.detail-price-block h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    font-weight: 400;
+    margin: 8px 0 4px;
+}
+
+.detail-price-note {
+    font-size: 10px;
+    color: #929085;
+}
+
+.rent-car-button {
+    background: #293c31;
+    color: #f7f4e9;
+    text-decoration: none;
+    padding: 16px 19px;
+    font-size: 11px;
+    letter-spacing: .5px;
+}
+
+.rent-car-button span {
+    color: #c3a875;
+    margin-left: 12px;
+}
+
+.car-spec-section {
+    padding: 75px 0 90px;
+    border-top: 1px solid #dedbd1;
+}
+
+.spec-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.spec-heading h2 {
+    font-size: 38px;
+}
+
+.spec-heading p {
+    color: #858579;
+    font-size: 13px;
+}
+
+.spec-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid #dedbd1;
+    border-left: 1px solid #dedbd1;
+}
+
+.spec-item {
+    padding: 27px 25px;
+    border-right: 1px solid #dedbd1;
+    border-bottom: 1px solid #dedbd1;
+}
+
+.spec-item span {
+    display: block;
+    color: #918d7f;
+    font-size: 11px;
+    margin-bottom: 12px;
+}
+
+.spec-item strong {
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.car-closing {
+    background: #293c31;
+    color: #f6f3e9;
+    padding: 65px 25px;
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.car-closing > span {
+    color: #c3a875;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.car-closing h2 {
+    font-size: 38px;
+    margin: 15px 0 25px;
+}
+
+.car-closing a {
+    display: inline-block;
+    color: #f6f3e9;
+    border-bottom: 1px solid #bca477;
+    padding-bottom: 8px;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.car-page-footer {
+    background: #1f3027;
+    color: #e8e5d9;
+    padding: 28px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.car-page-footer > span {
+    color: #bca477;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.car-page-footer > a:last-child {
+    color: #e8e5d9;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+@media (max-width: 900px) {
+    .fleet-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .car-detail-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .car-detail-image {
+        height: 380px;
+    }
+
+    .spec-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .velorent-collection {
+        padding: 55px 5%;
+    }
+
+    .collection-heading {
+        display: block;
+    }
+
+    .collection-count {
+        display: block;
+        margin-top: 18px;
+    }
+
+    .fleet-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .car-page-header {
+        padding: 0 5%;
+    }
+
+    .car-page-header nav {
+        display: none;
+    }
+
+    .header-book {
+        font-size: 10px;
+        padding: 10px;
+    }
+
+    .car-detail-page {
+        padding: 0 5%;
+    }
+
+    .car-detail-image {
+        height: 260px;
+    }
+
+    .spec-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .spec-item {
+        padding: 20px 13px;
+    }
+
+    .car-page-footer {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+}

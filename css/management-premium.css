@@ -1,0 +1,669 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+/* ==========================================
+   VELORENT PREMIUM MANAGEMENT THEME
+   ========================================== */
+
+:root {
+    --bg: #f5f3ed;
+    --background: #f5f3ed;
+    --surface: #fffefa;
+    --card: #fffefa;
+    --primary: #20382e;
+    --primary-dark: #172b23;
+    --accent: #20382e;
+    --accent-hover: #365345;
+    --accent-soft: #e8eee8;
+    --text: #252b26;
+    --text-primary: #252b26;
+    --text-secondary: #777b71;
+    --muted: #777b71;
+    --border: #e1dfd5;
+    --gold: #b49a69;
+    --gold-light: #ded2b9;
+    --success: #52735d;
+    --danger: #a34848;
+    --warning: #a58a55;
+    --font-body: "DM Sans", sans-serif;
+    --font-heading: "Playfair Display", Georgia, serif;
+}
+
+/* ==========================================
+   GLOBAL TYPOGRAPHY
+   ========================================== */
+
+body {
+    background: #f5f3ed !important;
+    color: #252b26;
+    font-family: "DM Sans", sans-serif !important;
+    font-size: 14px !important;
+    line-height: 1.65;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: "DM Sans", sans-serif !important;
+    font-size: 14px !important;
+}
+
+h1, h2, h3, h4 {
+    font-family: "Playfair Display", Georgia, serif;
+    color: #20382e;
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: 42px !important;
+    letter-spacing: -1.3px;
+}
+
+h2 {
+    font-size: 28px;
+    letter-spacing: -0.5px;
+}
+
+h3 {
+    font-size: 23px;
+}
+
+p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+::selection {
+    background: #20382e;
+    color: #fffefa;
+}
+
+/* ==========================================
+   SIDEBAR
+   ========================================== */
+
+.sidebar {
+    background: #172b23 !important;
+    color: #e9e8df;
+    border-right: 1px solid #31473a;
+}
+
+.sidebar .brand {
+    color: #f5f3ed;
+}
+
+.sidebar .brand-mark {
+    background: transparent !important;
+    border: 1px solid #b49a69;
+    color: #b49a69 !important;
+    border-radius: 0;
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    font-style: italic;
+}
+
+.sidebar .brand-text {
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    font-weight: 500;
+}
+
+.sidebar .brand-text span {
+    color: #b49a69;
+}
+
+.sidebar small {
+    color: #a7b0a6;
+}
+
+.sidebar nav a,
+.sidebar .nav-link,
+.sidebar .nav-item {
+    font-size: 14px !important;
+    font-weight: 500;
+    color: #bdc8bf;
+    border-radius: 3px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.sidebar nav a:hover,
+.sidebar .nav-link:hover,
+.sidebar .nav-item:hover {
+    color: #fffefa;
+    background: rgba(255,255,255,0.06);
+}
+
+.sidebar nav a.active,
+.sidebar .nav-link.active,
+.sidebar .nav-item.active {
+    background: rgba(180,154,105,0.12) !important;
+    color: #e8d9ba !important;
+    box-shadow: inset 2px 0 #b49a69;
+}
+
+.sidebar-label,
+.nav-label,
+.nav-section-label,
+.nav-group-title,
+.sidebar-heading,
+.sidebar-section-title {
+    color: #8b9c90 !important;
+    font-size: 10px !important;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+}
+
+.sidebar .avatar {
+    background: #344a3d;
+    color: #ded2b9;
+}
+
+/* ==========================================
+   TOPBAR
+   ========================================== */
+
+.topbar {
+    background: #fffefa !important;
+    border-bottom: 1px solid #e1dfd5;
+    min-height: 76px;
+    box-shadow: none !important;
+}
+
+.breadcrumb,
+.breadcrumbs {
+    font-size: 14px !important;
+    color: #777b71;
+}
+
+.topbar-right {
+    font-size: 13px;
+}
+
+.system-status {
+    color: #52735d;
+}
+
+/* ==========================================
+   PAGE HEADERS
+   ========================================== */
+
+.page-header,
+.page-heading,
+.page-intro {
+    margin-bottom: 30px;
+}
+
+.page-header h1,
+.page-heading h1,
+.page-intro h1 {
+    color: #172b23;
+    font-size: 42px !important;
+}
+
+.page-header p,
+.page-heading p,
+.page-intro p,
+.page-description,
+.subtitle {
+    color: #777b71;
+    font-size: 14px !important;
+    line-height: 1.7;
+}
+
+.eyebrow,
+.kicker,
+.overline {
+    color: #978052 !important;
+    font-size: 10px !important;
+    font-weight: 600;
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+}
+
+/* ==========================================
+   PANELS AND CARDS
+   ========================================== */
+
+.panel,
+.card,
+.table-card,
+.data-card,
+.form-card,
+.report-card,
+.stat-card,
+.summary-card,
+.content-card {
+    background: #fffefa !important;
+    border: 1px solid #e1dfd5 !important;
+    border-radius: 5px !important;
+    box-shadow: 0 4px 18px rgba(32,56,46,0.035);
+}
+
+.panel-header,
+.panel-heading,
+.card-header,
+.card-heading {
+    border-color: #e1dfd5;
+}
+
+.panel-header h2,
+.panel-heading h2,
+.card-header h2,
+.card-heading h2 {
+    font-size: 26px;
+}
+
+.stat-card strong,
+.stat-value,
+.metric-value,
+.summary-value {
+    font-family: "Playfair Display", serif;
+    font-size: 32px !important;
+    font-weight: 500;
+    color: #20382e;
+}
+
+.stat-label,
+.metric-label,
+.summary-label {
+    font-size: 13px !important;
+    color: #777b71;
+}
+
+/* ==========================================
+   PREMIUM TABLES
+   ========================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px !important;
+}
+
+thead {
+    background: #eeeee6 !important;
+}
+
+table th {
+    background: #eeeee6 !important;
+    color: #526056 !important;
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px !important;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: left;
+    padding: 16px !important;
+    border-bottom: 1px solid #deded3;
+}
+
+table td {
+    color: #252b26;
+    font-size: 14px !important;
+    padding: 18px 16px !important;
+    border-bottom: 1px solid #e8e6dc;
+    vertical-align: middle;
+}
+
+tbody tr {
+    transition: background 0.2s;
+}
+
+tbody tr:hover {
+    background: #f5f4ed !important;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.table-wrapper,
+.table-responsive,
+.table-container {
+    overflow-x: auto;
+}
+
+/* ==========================================
+   BUTTONS
+   ========================================== */
+
+.btn,
+.button,
+button[type="submit"] {
+    font-family: "DM Sans", sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 600;
+    min-height: 42px;
+    padding: 11px 19px;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-primary,
+.primary-btn,
+button[type="submit"] {
+    background: #20382e !important;
+    color: #fffefa !important;
+    border: 1px solid #20382e !important;
+}
+
+.btn-primary:hover,
+.primary-btn:hover,
+button[type="submit"]:hover {
+    background: #365345 !important;
+    border-color: #365345 !important;
+}
+
+.btn-secondary,
+.btn-outline,
+.secondary-btn {
+    background: #fffefa !important;
+    border: 1px solid #d8d7cb !important;
+    color: #20382e !important;
+}
+
+.btn-secondary:hover,
+.btn-outline:hover,
+.secondary-btn:hover {
+    background: #eeeee6 !important;
+}
+
+.btn-danger,
+.danger-btn {
+    background: #f3e6e2 !important;
+    color: #a34848 !important;
+    border: 1px solid #e6cbc5 !important;
+}
+
+/* ==========================================
+   TABLE ACTION BUTTONS
+   ========================================== */
+
+table button,
+table .btn,
+table .action-btn {
+    min-height: 32px;
+    padding: 7px 12px !important;
+    margin: 2px;
+    border-radius: 3px;
+    font-size: 12px !important;
+    font-weight: 600;
+    cursor: pointer;
+    background: #e8eee8;
+    color: #20382e;
+    border: 1px solid #d3dfd4;
+    transition: all 0.2s;
+}
+
+table button:hover {
+    background: #20382e;
+    color: white;
+}
+
+table .delete-btn,
+table .btn-delete,
+table .btn-danger,
+table button[data-action="delete"] {
+    background: #f3e6e2 !important;
+    color: #a34848 !important;
+    border: 1px solid #e6cbc5 !important;
+}
+
+table .delete-btn:hover,
+table .btn-delete:hover,
+table .btn-danger:hover,
+table button[data-action="delete"]:hover {
+    background: #a34848 !important;
+    color: white !important;
+}
+
+/* ==========================================
+   FORM ELEMENTS
+   ========================================== */
+
+label {
+    font-size: 13px !important;
+    font-weight: 600;
+    color: #34453a;
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]),
+select,
+textarea {
+    background: #fffefa !important;
+    color: #252b26 !important;
+    border: 1px solid #dcdcd0 !important;
+    border-radius: 3px;
+    padding: 12px 15px;
+    font-size: 14px !important;
+    min-height: 44px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #52735d !important;
+    box-shadow: 0 0 0 3px rgba(82,115,93,0.09);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #92968b;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+}
+
+/* ==========================================
+   SEARCH AND FILTERS
+   ========================================== */
+
+.search-box,
+.search-input,
+.search-field {
+    font-size: 14px !important;
+}
+
+.toolbar,
+.table-toolbar,
+.filter-bar,
+.filters {
+    border-color: #e1dfd5;
+}
+
+.toolbar button,
+.filter-bar button {
+    font-size: 13px !important;
+}
+
+/* ==========================================
+   STATUS BADGES
+   ========================================== */
+
+.badge,
+.status-badge,
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 11px;
+    font-size: 11px !important;
+    font-weight: 600;
+    border-radius: 3px;
+    line-height: 1.5;
+}
+
+.badge-success,
+.status-active,
+.status-available,
+.status-completed,
+.status-paid {
+    background: #e4ede3 !important;
+    color: #42664c !important;
+}
+
+.badge-warning,
+.status-pending,
+.status-rented,
+.status-maintenance {
+    background: #f1ead8 !important;
+    color: #8e743e !important;
+}
+
+.badge-danger,
+.status-overdue,
+.status-cancelled,
+.status-unpaid {
+    background: #f3e1e1 !important;
+    color: #a34848 !important;
+}
+
+.badge-info {
+    background: #e5eae8 !important;
+    color: #52685e !important;
+}
+
+/* ==========================================
+   MODALS AND DIALOGS
+   ========================================== */
+
+.modal,
+.modal-content,
+.dialog,
+.dialog-content {
+    font-family: "DM Sans", sans-serif;
+}
+
+.modal-content,
+.modal-dialog,
+.dialog-content {
+    background: #fffefa !important;
+    border: 1px solid #dedbd0;
+    border-radius: 6px !important;
+    box-shadow: 0 24px 70px rgba(23,43,35,0.18);
+}
+
+.modal-header,
+.modal-footer,
+.dialog-header,
+.dialog-footer {
+    border-color: #e1dfd5 !important;
+}
+
+.modal-title,
+.modal-header h2,
+.dialog-header h2 {
+    font-family: "Playfair Display", serif;
+    color: #20382e;
+    font-size: 28px !important;
+    font-weight: 500;
+}
+
+.modal-backdrop,
+.modal-overlay {
+    background-color: rgba(23,43,35,0.45);
+}
+
+/* ==========================================
+   PAGINATION
+   ========================================== */
+
+.pagination button,
+.pagination a {
+    border: 1px solid #e1dfd5;
+    background: #fffefa;
+    color: #20382e;
+    padding: 8px 13px;
+    font-size: 13px;
+    border-radius: 3px;
+}
+
+.pagination .active {
+    background: #20382e;
+    color: #fffefa;
+    border-color: #20382e;
+}
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+
+.footer,
+.page-footer {
+    border-color: #e1dfd5;
+    color: #777b71;
+    font-size: 11px !important;
+    letter-spacing: 0.6px;
+}
+
+/* ==========================================
+   SCROLLBAR
+   ========================================== */
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #eeede5;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #b6b9ad;
+    border-radius: 5px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+    background: #172b23;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: #405448;
+}
+
+/* ==========================================
+   RESPONSIVE TYPOGRAPHY
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    h1,
+    .page-header h1,
+    .page-heading h1 {
+        font-size: 32px !important;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    table th {
+        padding: 12px !important;
+    }
+
+    table td {
+        padding: 14px 12px !important;
+    }
+}

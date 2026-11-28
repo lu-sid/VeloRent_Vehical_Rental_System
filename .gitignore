@@ -1,0 +1,15 @@
+node_modules/
+.env
+backend/.env
+backups/
+*.backup.html
+*.backup.css
+node_modules/
+.env
+.env.*
+!.env.example
+backups/
+*.backup.html
+*.backup.css
+*.log
+.DS_Store

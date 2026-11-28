@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VeloRent | Vehicle Collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/car-details.css">
+</head>
+
+<body data-car-id="porsche-911">
+
+<header class="car-page-header">
+    <a href="index.html" class="car-logo">VELO<span>RENT</span></a>
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="index.html#collection">Collection</a>
+        <a href="rentals.html">Rentals</a>
+    </nav>
+    <a href="rentals.html" class="header-book">Reserve a vehicle ↗</a>
+</header>
+
+<main class="car-detail-page">
+
+    <div class="car-breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="index.html#collection">Collection</a>
+        <span>/</span>
+        <span>Vehicle details</span>
+    </div>
+
+    <section class="car-detail-hero">
+        <div class="car-detail-image">
+            <img id="car-hero-image" src="" alt="Luxury vehicle">
+            <div class="image-caption">THE VELORENT COLLECTION</div>
+        </div>
+
+        <div class="car-detail-intro">
+            <span class="detail-eyebrow" id="car-category"></span>
+            <h1 id="car-name"></h1>
+            <div class="detail-line"></div>
+            <p id="car-description"></p>
+
+            <div class="detail-price-block">
+                <div>
+                    <span class="detail-price-label">DAILY RATE</span>
+                    <h2 id="car-price"></h2>
+                    <span class="detail-price-note">Per day · Taxes may apply</span>
+                </div>
+                <a href="rentals.html" id="rent-car-button" class="rent-car-button">
+                    Reserve this vehicle <span>↗</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="car-spec-section">
+        <div class="spec-heading">
+            <span class="detail-eyebrow">THE DETAILS</span>
+            <h2>Crafted to be experienced.</h2>
+            <p>Discover the specifications behind this exceptional vehicle.</p>
+        </div>
+
+        <div class="spec-grid" id="car-specifications"></div>
+    </section>
+
+    <section class="car-closing">
+        <span>YOUR NEXT DRIVE BEGINS HERE</span>
+        <h2>Make the journey memorable.</h2>
+        <a href="rentals.html">Explore rental options ↗</a>
+    </section>
+
+</main>
+
+<footer class="car-page-footer">
+    <a href="index.html" class="car-logo">VELO<span>RENT</span></a>
+    <span>THE ART OF DRIVING.</span>
+    <a href="index.html">Return to dashboard ↑</a>
+</footer>
+
+<script src="js/cars.js"></script>
+<script src="js/car-details.js"></script>
+
+</body>
+</html>
