@@ -1,0 +1,476 @@
+﻿/* ==========================================
+   VELORENT — PRIVATE AUTOMOTIVE COLLECTION
+========================================== */
+
+body[data-car-id] {
+    --luxury-green: #20382e;
+    --luxury-dark: #172a22;
+    --luxury-ivory: #f5f3ed;
+    --luxury-gold: #b49a69;
+    --luxury-border: #dedbd0;
+    --luxury-muted: #72766b;
+
+    margin: 0;
+    background: var(--luxury-ivory);
+    color: var(--luxury-green);
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+}
+
+body[data-car-id] * {
+    box-sizing: border-box;
+}
+
+body[data-car-id] a {
+    transition: all .25s ease;
+}
+
+/* HEADER */
+
+body[data-car-id] .car-page-header {
+    height: 96px;
+    padding: 0 6%;
+    background: var(--luxury-dark);
+    border-bottom: 1px solid rgba(180,154,105,.3);
+}
+
+body[data-car-id] .car-logo {
+    font-family: "Playfair Display", serif;
+    font-size: 27px;
+    font-weight: 500;
+    letter-spacing: 5px;
+}
+
+body[data-car-id] .car-page-header nav {
+    gap: 42px;
+}
+
+body[data-car-id] .car-page-header nav a {
+    font-size: 14px;
+    color: #e5e2d7;
+}
+
+body[data-car-id] .car-page-header nav a:hover {
+    color: var(--luxury-gold);
+}
+
+body[data-car-id] .header-book {
+    font-size: 13px;
+    padding: 15px 24px;
+    border: 1px solid var(--luxury-gold);
+}
+
+body[data-car-id] .header-book:hover {
+    background: var(--luxury-gold);
+    color: var(--luxury-dark);
+}
+
+/* PAGE LAYOUT */
+
+body[data-car-id] .car-detail-page {
+    max-width: 1800px;
+    margin: auto;
+    padding: 0 6%;
+    background: var(--luxury-ivory);
+}
+
+body[data-car-id] .car-breadcrumb {
+    padding: 30px 0;
+    font-size: 13px;
+    align-items: center;
+    gap: 16px;
+}
+
+body[data-car-id] .car-breadcrumb a:hover {
+    color: var(--luxury-gold);
+}
+
+/* CINEMATIC VEHICLE HERO */
+
+body[data-car-id] .car-detail-hero {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    align-items: center;
+    gap: clamp(35px, 5vw, 90px);
+    padding: 25px 0 100px;
+}
+
+body[data-car-id] .car-detail-image {
+    height: clamp(440px, 43vw, 690px);
+    position: relative;
+    background: #dedbd0;
+    border-radius: 3px;
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(23,42,34,.09);
+}
+
+body[data-car-id] .car-detail-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 1.2s ease;
+}
+
+body[data-car-id] .car-detail-image:hover img {
+    transform: scale(1.045);
+}
+
+body[data-car-id] .image-caption {
+    bottom: 24px;
+    left: 24px;
+    padding: 12px 17px;
+    background: rgba(23,42,34,.85);
+    color: #f5f3ed;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-shadow: none;
+}
+
+/* VEHICLE INFORMATION */
+
+body[data-car-id] .car-detail-intro {
+    padding: 20px 0;
+}
+
+body[data-car-id] .detail-eyebrow {
+    display: inline-block;
+    color: #92784c;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+body[data-car-id] .car-detail-intro h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(44px, 5vw, 78px);
+    line-height: 1.08;
+    font-weight: 400;
+    letter-spacing: -2px;
+    margin: 23px 0 30px;
+    color: var(--luxury-green);
+}
+
+body[data-car-id] .detail-line {
+    width: 85px;
+    height: 2px;
+    background: var(--luxury-gold);
+    margin-bottom: 28px;
+}
+
+body[data-car-id] .car-detail-intro > p {
+    font-size: 16px;
+    line-height: 1.95;
+    color: var(--luxury-muted);
+    max-width: 540px;
+}
+
+/* RENTAL PRICING */
+
+body[data-car-id] .detail-price-block {
+    margin-top: 38px;
+    padding: 30px;
+    background: #fffefa;
+    border: 1px solid var(--luxury-border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+body[data-car-id] .detail-price-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #92784c;
+}
+
+body[data-car-id] .detail-price-block h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 12px 0 7px;
+    color: var(--luxury-green);
+    font-weight: 400;
+}
+
+body[data-car-id] .detail-price-note {
+    font-size: 12px;
+    color: var(--luxury-muted);
+}
+
+body[data-car-id] .rent-car-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 24px;
+    min-height: 56px;
+    background: var(--luxury-green);
+    color: var(--luxury-ivory);
+    border: 1px solid var(--luxury-green);
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+body[data-car-id] .rent-car-button:hover {
+    background: var(--luxury-dark);
+    border-color: var(--luxury-gold);
+    transform: translateY(-2px);
+}
+
+body[data-car-id] .rent-car-button span {
+    font-size: 18px;
+    color: var(--luxury-gold);
+}
+
+/* TECHNICAL SPECIFICATIONS */
+
+body[data-car-id] .car-spec-section {
+    padding: 90px 0 100px;
+    border-top: 1px solid var(--luxury-border);
+}
+
+body[data-car-id] .spec-heading {
+    margin-bottom: 55px;
+}
+
+body[data-car-id] .spec-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(36px, 4vw, 54px);
+    font-weight: 400;
+    margin: 20px 0;
+    letter-spacing: -1px;
+}
+
+body[data-car-id] .spec-heading p {
+    font-size: 16px;
+    color: var(--luxury-muted);
+    line-height: 1.7;
+}
+
+body[data-car-id] .spec-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border: none;
+    gap: 18px;
+}
+
+body[data-car-id] .spec-item {
+    position: relative;
+    padding: 32px 26px;
+    min-height: 145px;
+    background: #fffefa;
+    border: 1px solid var(--luxury-border);
+    transition: transform .3s ease, border-color .3s ease;
+}
+
+body[data-car-id] .spec-item::before {
+    content: "";
+    display: block;
+    width: 27px;
+    height: 2px;
+    background: var(--luxury-gold);
+    margin-bottom: 23px;
+}
+
+body[data-car-id] .spec-item:hover {
+    transform: translateY(-4px);
+    border-color: var(--luxury-gold);
+}
+
+body[data-car-id] .spec-item span {
+    color: var(--luxury-muted);
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+body[data-car-id] .spec-item strong {
+    display: block;
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    line-height: 1.4;
+    font-weight: 400;
+    color: var(--luxury-green);
+}
+
+/* CLOSING BOOKING SECTION */
+
+body[data-car-id] .car-closing {
+    position: relative;
+    background: var(--luxury-green);
+    color: var(--luxury-ivory);
+    padding: 100px 35px;
+    margin-bottom: 80px;
+    outline: 1px solid rgba(180,154,105,.5);
+    outline-offset: -15px;
+}
+
+body[data-car-id] .car-closing > span {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #d0b98d;
+}
+
+body[data-car-id] .car-closing h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(34px, 4vw, 58px);
+    font-weight: 400;
+    margin: 25px 0 35px;
+}
+
+body[data-car-id] .car-closing a {
+    display: inline-block;
+    padding: 16px 30px;
+    border: 1px solid var(--luxury-gold);
+    font-size: 14px;
+    color: var(--luxury-ivory);
+}
+
+body[data-car-id] .car-closing a:hover {
+    background: var(--luxury-gold);
+    color: var(--luxury-dark);
+}
+
+/* FOOTER */
+
+body[data-car-id] .car-page-footer {
+    background: var(--luxury-dark);
+    padding: 40px 6%;
+    border-top: 1px solid var(--luxury-gold);
+}
+
+body[data-car-id] .car-page-footer > span {
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+body[data-car-id] .car-page-footer > a:last-child {
+    font-size: 13px;
+}
+
+/* ACCESSIBILITY */
+
+body[data-car-id] a:focus-visible {
+    outline: 2px solid var(--luxury-gold);
+    outline-offset: 5px;
+}
+
+/* ENTRANCE ANIMATIONS */
+
+@keyframes luxuryReveal {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body[data-car-id] .car-detail-image {
+    animation: luxuryReveal .8s ease both;
+}
+
+body[data-car-id] .car-detail-intro {
+    animation: luxuryReveal .8s .15s ease both;
+}
+
+body[data-car-id] .car-spec-section {
+    animation: luxuryReveal .8s .25s ease both;
+}
+
+/* TABLET */
+
+@media (max-width: 1050px) {
+    body[data-car-id] .car-detail-hero {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding-bottom: 60px;
+    }
+
+    body[data-car-id] .car-detail-image {
+        height: 500px;
+    }
+
+    body[data-car-id] .car-detail-intro {
+        max-width: 750px;
+    }
+
+    body[data-car-id] .spec-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    body[data-car-id] .car-page-header {
+        height: 75px;
+        padding: 0 5%;
+    }
+
+    body[data-car-id] .car-logo {
+        font-size: 20px;
+        letter-spacing: 3px;
+    }
+
+    body[data-car-id] .header-book {
+        padding: 10px;
+        font-size: 11px;
+    }
+
+    body[data-car-id] .car-detail-page {
+        padding: 0 5%;
+    }
+
+    body[data-car-id] .car-detail-image {
+        height: 300px;
+    }
+
+    body[data-car-id] .car-detail-intro h1 {
+        font-size: 43px;
+    }
+
+    body[data-car-id] .car-detail-intro > p {
+        font-size: 15px;
+    }
+
+    body[data-car-id] .detail-price-block {
+        padding: 22px;
+    }
+
+    body[data-car-id] .rent-car-button {
+        width: 100%;
+    }
+
+    body[data-car-id] .spec-grid {
+        gap: 10px;
+    }
+
+    body[data-car-id] .spec-item {
+        padding: 20px 15px;
+    }
+
+    body[data-car-id] .spec-item strong {
+        font-size: 19px;
+    }
+
+    body[data-car-id] .car-closing {
+        padding: 65px 25px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body[data-car-id] *,
+    body[data-car-id] *::before {
+        animation: none !important;
+        transition: none !important;
+    }
+}
