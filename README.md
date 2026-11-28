@@ -1,4 +1,4 @@
-﻿# VeloRent | Vehicle Rental Management System
+﻿# VeloRent™ | Vehicle Rental Management System
 
 > A full-stack vehicle rental management system combining a premium automotive interface with a structured MySQL relational database.
 
@@ -2401,6 +2401,27 @@ For contribution history, refer to the GitHub repository:
 https://github.com/lu-sid/VeloRent_Vehical_Rental_System/graphs/contributors
 
 ---
+## Copyright and Intellectual Property
+
+**Copyright © 2026 VeloRent Development Team. All rights reserved.**
+
+VeloRent™ is a collaboratively developed academic software project. Copyright in the original source code, documentation, custom interface components and project-specific implementations belongs to their respective copyright holders.
+
+Unauthorized reproduction, redistribution or commercial use of the original project materials is prohibited except as permitted by applicable law or expressly authorized by the copyright holders.
+
+### Trademark Notice
+
+The VeloRent™ name and associated project branding are used to identify this academic project.
+
+All third-party automotive brand names, logos, images, videos and trademarks belong to their respective owners. VeloRent is an independent academic project and is not affiliated with, endorsed by or sponsored by any vehicle manufacturer.
+
+Third-party libraries and assets remain subject to their respective licenses and usage terms.
+
+### License
+
+No general open-source license is granted for the original project materials. Permission must be obtained from the respective copyright holders for uses beyond those permitted by applicable law.
+
+---
 
 ## Conclusion
 
@@ -2414,14 +2435,18 @@ By combining database-driven functionality with a premium automotive-inspired in
 
 ---
 
+---
+
 <div align="center">
 
-# V E L O R E N T
+<h1>V E L O R E N T ™</h1>
 
-**Vehicle Rental Management System**
+<strong>Vehicle Rental Management System</strong>
 
-*Refined design. Structured data. Seamless management.*
+<i>Refined design. Structured data. Seamless management.</i>
 
 Developed as a Database Management Systems Academic Project.
+
+© 2026 VeloRent Development Team. All Rights Reserved.
 
 </div>
