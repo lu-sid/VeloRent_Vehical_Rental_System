@@ -13,3 +13,4 @@ backups/
 *.backup.css
 *.log
 .DS_Store
+*.bak

@@ -667,3 +667,52 @@ textarea {
         padding: 14px 12px !important;
     }
 }
+
+/* ==========================================
+   BACKEND-CONNECTED UI: filters, reports, errors
+   ========================================== */
+.toolbar { align-items: flex-end; }
+.filter { display: flex; flex-direction: column; gap: 4px; font-size: 11px; color: #777b71; }
+.filter select, .filter input { background: #fffefa; border: 1px solid #e1dfd5; border-radius: 5px; padding: 10px 12px; font-size: 13px; color: #252b26; min-width: 130px; }
+.toolbar .search-box { min-width: 220px; }
+.report-controls { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-end; margin-bottom: 10px; }
+.report-controls #report-select { min-width: 320px; }
+.report-params { display: flex; flex-wrap: wrap; gap: 14px; }
+.report-total { margin-top: 14px; font-weight: 700; color: #20382e; font-size: 15px; }
+.sql-box { margin-top: 16px; }
+.sql-box summary { cursor: pointer; color: #20382e; font-weight: 600; font-size: 13px; }
+.sql-box pre { background: #172b23; color: #f5f3ed; padding: 16px; border-radius: 6px; overflow-x: auto; font-size: 12px; line-height: 1.6; }
+.error-state { color: #bd6660; }
+
+
+/* VeloRent live estimates */
+
+.live-calculation {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px;
+    border: 1px solid #d7cfbb;
+    border-left: 3px solid #b49a69;
+    background: #f5f3ed;
+    color: #20382e;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.live-calculation strong {
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 11px;
+}
+
+.live-calculation b {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.live-calculation small {
+    color: #68756d;
+    line-height: 1.5;
+}
