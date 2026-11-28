@@ -1112,3 +1112,55 @@ label {
         font-size: 11px;
     }
 }
+
+/* ==========================================
+   CLICKABLE VEHICLE CARDS
+========================================== */
+
+a.car-card {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform .35s ease,
+                box-shadow .35s ease;
+}
+
+a.car-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(32,56,46,.12);
+}
+
+a.car-card .car-image img {
+    transition: transform .7s ease;
+}
+
+a.car-card:hover .car-image img {
+    transform: scale(1.06);
+}
+
+a.car-card:hover .car-arrow {
+    background: #20382e;
+    color: #f5f3ed;
+}
+
+a.car-card:focus-visible {
+    outline: 2px solid #b49a69;
+    outline-offset: 5px;
+}
+
+a.car-card .car-brand {
+    text-transform: uppercase;
+}
+
+a.car-card .car-category {
+    text-transform: uppercase;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    a.car-card,
+    a.car-card .car-image img {
+        transition: none;
+    }
+}
+
